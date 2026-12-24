@@ -38,6 +38,7 @@ Apenas imagens institucionais. Detalhes de projetos privados, propriedade intele
 | 🎬 **EVEX Motion Studio** | Independent audiovisual research, animation and digital production / Pesquisa audiovisual, animação e produção digital independentes. |
 | 🌐 **EVEX Conversation** | Educational Android application in development for AI-assisted English conversation and offline learning / Aplicativo educacional Android em desenvolvimento para conversação em inglês com IA e aprendizado offline. |
 | ⚖️ **EVEX Jurídico** | Legal technology initiative supporting the organization of judicial auxiliary activities and professional documentation / Iniciativa de tecnologia jurídica voltada à organização das atividades de auxiliares da Justiça e da documentação profissional. |
+| 📈 **EVEX Trader Pro** | Independent financial technology research focused on market analysis, simulation and quantitative studies / Pesquisa independente em tecnologia financeira, com foco em análise de mercado, simulações e estudos quantitativos. |
 
 These initiatives are presented at an institutional level only. Internal applications, client or case information, code, technical architecture and unpublished intellectual property remain private.
 
