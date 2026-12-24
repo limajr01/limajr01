@@ -15,12 +15,15 @@
 
 <table>
 <tr>
-<td width="36%" align="center"><img src="assets/evex-handcraft-studio.svg" alt="EVEX Handcraft Studio — official visual identity" width="260" /></td>
-<td width="64%" align="center"><img src="assets/os-essenciais.svg" alt="Os Essenciais — the six characters" width="530" /></td>
+<td width="50%" align="center"><img src="assets/evex-handcraft-studio.svg" alt="EVEX Handcraft Studio — official visual identity" width="320" /></td>
+<td width="50%" align="center"><a href="https://essencialnamao.com.br/"><img src="assets/essencial-na-mao.svg" alt="Essencial na Mão — logo oficial" width="185" /></a></td>
 </tr>
 <tr>
 <td align="center"><strong>EVEX Handcraft Studio</strong><br />Independent creative development / Criação autoral independente</td>
-<td align="center"><strong><a href="https://essencialnamao.com.br/">Essencial na Mão — Os Essenciais</a></strong><br />Digital storytelling and creative communication / Narrativa digital e comunicação criativa</td>
+<td align="center"><strong><a href="https://essencialnamao.com.br/">Essencial na Mão</a></strong><br />Digital storytelling and creative communication / Narrativa digital e comunicação criativa</td>
+</tr>
+<tr>
+<td colspan="2" align="center"><img src="assets/os-essenciais.svg" alt="Os Essenciais — the six characters" width="650" /><br /><strong>Os Essenciais</strong></td>
 </tr>
 </table>
 
