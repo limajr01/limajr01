@@ -31,6 +31,18 @@ Public institutional imagery only. Private project details, unpublished intellec
 
 Apenas imagens institucionais. Detalhes de projetos privados, propriedade intelectual não divulgada e ativos de produção não são incluídos. As artes de marca são apresentadas para identificação, sem concessão de licença de reutilização.
 
+## EVEX initiatives / Iniciativas EVEX
+
+| Initiative / Iniciativa | Public overview / Apresentação pública |
+| --- | --- |
+| 🎬 **EVEX Motion Studio** | Independent audiovisual research, animation and digital production / Pesquisa audiovisual, animação e produção digital independentes. |
+| 🌐 **EVEX Conversation** | Educational Android application in development for AI-assisted English conversation and offline learning / Aplicativo educacional Android em desenvolvimento para conversação em inglês com IA e aprendizado offline. |
+| ⚖️ **EVEX Jurídico** | Legal technology initiative supporting the organization of judicial auxiliary activities and professional documentation / Iniciativa de tecnologia jurídica voltada à organização das atividades de auxiliares da Justiça e da documentação profissional. |
+
+These initiatives are presented at an institutional level only. Internal applications, client or case information, code, technical architecture and unpublished intellectual property remain private.
+
+As iniciativas são apresentadas apenas em nível institucional. Aplicações internas, dados de clientes ou processos, código, arquitetura técnica e propriedade intelectual não divulgada permanecem privados.
+
 ## Technology toolkit / Ferramentas tecnológicas
 
 Tools used or currently studied / Ferramentas de uso e estudo contínuo.
@@ -41,8 +53,8 @@ Tools used or currently studied / Ferramentas de uso e estudo contínuo.
 **Game development / Jogos**  
 ![Godot](https://img.shields.io/badge/Godot-363f4b?style=flat-square&logo=godotengine&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-363f4b?style=flat-square&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-363f4b?style=flat-square&logo=unrealengine&logoColor=white)
 
-**AI-assisted work / Trabalho assistido por IA**  
-![ChatGPT](https://img.shields.io/badge/ChatGPT-363f4b?style=flat-square&logo=openai&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-363f4b?style=flat-square&logo=claude&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-363f4b?style=flat-square&logo=googlegemini&logoColor=white)
+**AI-assisted work & mobile / IA e desenvolvimento móvel**  
+![ChatGPT](https://img.shields.io/badge/ChatGPT-363f4b?style=flat-square&logo=openai&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-363f4b?style=flat-square&logo=claude&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-363f4b?style=flat-square&logo=googlegemini&logoColor=white) ![Android](https://img.shields.io/badge/Android-363f4b?style=flat-square&logo=android&logoColor=white)
 
 **Visual production / Produção visual**  
 ![Blender](https://img.shields.io/badge/Blender-363f4b?style=flat-square&logo=blender&logoColor=white) ![Krita](https://img.shields.io/badge/Krita-363f4b?style=flat-square&logo=krita&logoColor=white) ![Aseprite](https://img.shields.io/badge/Aseprite-363f4b?style=flat-square&logo=aseprite&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-363f4b?style=flat-square&logo=ffmpeg&logoColor=white)
@@ -63,6 +75,13 @@ Tools used or currently studied / Ferramentas de uso e estudo contínuo.
 | Photogrammetry / Fotogrametria | [Meshroom](https://github.com/limajr01/Meshroom), [COLMAP](https://github.com/limajr01/colmap) |
 | Computer vision / Visão computacional | [OpenCV](https://github.com/limajr01/opencv), [MediaPipe](https://github.com/limajr01/mediapipe) |
 | Lip sync / Sincronização labial | [Rhubarb Lip Sync NG](https://github.com/limajr01/blender_rhubarb_lipsync_ng) |
+
+**Educational and legal technology / Tecnologia educacional e jurídica**
+
+| Area / Área | Public references / Referências públicas |
+| --- | --- |
+| Mobile AI & language learning / IA móvel e aprendizado de idiomas | [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai), [ChatterUI](https://github.com/Vali-98/ChatterUI), [RTranslator](https://github.com/niedev/RTranslator) |
+| Legal information / Informação jurídica | [legislacao-br](https://github.com/limajr01/legislacao-br), [leis-brasil](https://github.com/limajr01/leis-brasil) |
 
 These are selected public third-party references for learning and evaluation, not claims of original authorship or integration into a finished product. Private source code, development plans and unreleased assets are excluded.
 
