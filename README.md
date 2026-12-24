@@ -2,7 +2,7 @@
 
 **Business Administration & Law | AI, Automation & Cybersecurity | Game Development & Digital Forensics**
 
-[English](#english) · [Português](#português) · [GitHub](https://github.com/limajr01)
+[English](#english) · [Português](#português) · [GitHub](https://github.com/limajr01) · [LinkedIn](https://www.linkedin.com/in/nilson-lima-operations/)
 
 ## Professional & creative identity / Identidade profissional e criativa
 
@@ -30,6 +30,43 @@
 Public institutional imagery only. Private project details, unpublished intellectual property and production assets are not included. The brand artwork is presented for identification; no license to reuse is granted.
 
 Apenas imagens institucionais. Detalhes de projetos privados, propriedade intelectual não divulgada e ativos de produção não são incluídos. As artes de marca são apresentadas para identificação, sem concessão de licença de reutilização.
+
+## Technology toolkit / Ferramentas tecnológicas
+
+Tools used or currently studied / Ferramentas de uso e estudo contínuo.
+
+**Development / Desenvolvimento**  
+![Python](https://img.shields.io/badge/Python-363f4b?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-363f4b?style=flat-square&logo=javascript&logoColor=white) ![Git](https://img.shields.io/badge/Git-363f4b?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-363f4b?style=flat-square&logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-363f4b?style=flat-square&logo=linux&logoColor=white)
+
+**Game development / Jogos**  
+![Godot](https://img.shields.io/badge/Godot-363f4b?style=flat-square&logo=godotengine&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-363f4b?style=flat-square&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-363f4b?style=flat-square&logo=unrealengine&logoColor=white)
+
+**AI-assisted work / Trabalho assistido por IA**  
+![ChatGPT](https://img.shields.io/badge/ChatGPT-363f4b?style=flat-square&logo=openai&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-363f4b?style=flat-square&logo=claude&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-363f4b?style=flat-square&logo=googlegemini&logoColor=white)
+
+**Visual production / Produção visual**  
+![Blender](https://img.shields.io/badge/Blender-363f4b?style=flat-square&logo=blender&logoColor=white) ![Krita](https://img.shields.io/badge/Krita-363f4b?style=flat-square&logo=krita&logoColor=white) ![Aseprite](https://img.shields.io/badge/Aseprite-363f4b?style=flat-square&logo=aseprite&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-363f4b?style=flat-square&logo=ffmpeg&logoColor=white)
+
+## Selected public repositories / Repositórios públicos selecionados
+
+**Educational work & contributions / Trabalhos e contribuições educacionais**
+
+- [AI and Productivity · Segundo Cérebro](https://github.com/limajr01/segundo-cerebro-ia-produtividade) — Responsible AI and productivity / IA responsável e produtividade.
+- [DIO Open Source — community profile](https://github.com/limajr01/dio-lab-open-source/blob/feat/community/limajr01/community/limajr01.md) · [PR #74942](https://github.com/digitalinnovationone/dio-lab-open-source/pull/74942) — Educational contribution; submission does not imply acceptance / Contribuição educacional; envio não implica aprovação.
+
+**Motion design & audiovisual research / Referências de motion design e audiovisual**
+
+| Area / Área | Public references / Referências públicas |
+| --- | --- |
+| Motion design & animation / Design motion e animação | [Motion Design](https://github.com/limajr01/motion-design-with-claude-and-codex), [AnimAide](https://github.com/limajr01/animaide), [Motion Matching](https://github.com/limajr01/Motion-Matching) |
+| Motion capture & retargeting / Captura e adaptação de movimento | [FreeMoCap](https://github.com/limajr01/freemocap), [KinectMocap4Blender](https://github.com/limajr01/KinectMocap4Blender), [Blender Mocap Cleanup](https://github.com/limajr01/Blender-Mocap-Cleanup) |
+| Photogrammetry / Fotogrametria | [Meshroom](https://github.com/limajr01/Meshroom), [COLMAP](https://github.com/limajr01/colmap) |
+| Computer vision / Visão computacional | [OpenCV](https://github.com/limajr01/opencv), [MediaPipe](https://github.com/limajr01/mediapipe) |
+| Lip sync / Sincronização labial | [Rhubarb Lip Sync NG](https://github.com/limajr01/blender_rhubarb_lipsync_ng) |
+
+These are selected public third-party references for learning and evaluation, not claims of original authorship or integration into a finished product. Private source code, development plans and unreleased assets are excluded.
+
+Estas são referências públicas de terceiros para estudo e avaliação, não declarações de autoria original nem de integração a um produto concluído. Código privado, planos de desenvolvimento e ativos inéditos não estão incluídos.
 
 ---
 
